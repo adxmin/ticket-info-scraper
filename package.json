@@ -1,0 +1,11 @@
+{
+  "name": "ticket-feishu-sync",
+  "private": true,
+  "scripts": {
+    "start:sync": "node sync-server.js",
+    "test:sync": "node --test test-sync.js"
+  },
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
